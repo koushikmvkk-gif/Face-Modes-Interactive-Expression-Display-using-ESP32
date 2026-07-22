@@ -1,0 +1,2 @@
+# Face-Modes-Interactive-Expression-Display-using-ESP32
+Face Modes is a compact embedded system that displays animated facial expressions on an  OLED screen based on user interaction via a touch sensor. It is designed to simulate basic  human-like expressions for robots and interactive devices.  This project demonstrates human-machine interaction (HMI), embedded UI design, and real time input handling.
